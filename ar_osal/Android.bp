@@ -4,6 +4,12 @@ cc_library_headers {
     export_include_dirs: ["api"],
 }
 
+cc_library_headers {
+    name: "libarosal_pd_headers",
+    vendor: true,
+    export_include_dirs: ["pd_headers"],
+}
+
 cc_library_shared {
     name: "liblx-osal",
     defaults: [
